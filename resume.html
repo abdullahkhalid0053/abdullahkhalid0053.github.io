@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdullah Khalid — Resume</title>
+    <style>
+      :root {
+        --ink: #0a0b0f;
+        --dim: #525866;
+        --paper: #ffffff;
+        --surface: #f4f4f2;
+        --blue: #2f66b8;
+        --blue-soft: #84afe5;
+        --rule: #e2e6ed;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--surface);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.55;
+        padding: 36px 20px;
+      }
+      .toolbar {
+        max-width: 860px;
+        margin: 0 auto 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--ink);
+        background: var(--paper);
+        color: var(--ink);
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .btn.primary {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .sheet {
+        max-width: 860px;
+        margin: 0 auto;
+        background: var(--paper);
+        border: 1px solid var(--rule);
+        border-radius: 16px;
+        padding: 46px 52px;
+        box-shadow: 0 24px 60px rgba(10, 11, 15, 0.08);
+      }
+      header {
+        border-bottom: 1.5px solid var(--ink);
+        padding-bottom: 22px;
+        margin-bottom: 26px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 18px;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: 38px;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+      .subtitle {
+        font-size: 15px;
+        color: var(--blue);
+        font-weight: 600;
+        margin-top: 6px;
+      }
+      .links {
+        text-align: right;
+        font-size: 13px;
+        color: var(--dim);
+      }
+      .links a {
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px solid var(--blue-soft);
+      }
+      .links div + div {
+        margin-top: 4px;
+      }
+      section {
+        margin-bottom: 24px;
+      }
+      h2 {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--blue);
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 6px;
+        margin-bottom: 12px;
+      }
+      .item + .item {
+        margin-top: 14px;
+      }
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .item-title {
+        font-size: 15.5px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .item-meta {
+        font-size: 12.5px;
+        color: var(--dim);
+        font-family: Consolas, monospace;
+      }
+      .item-sub {
+        font-size: 13px;
+        color: var(--blue);
+        margin-top: 2px;
+      }
+      p.desc {
+        font-size: 14px;
+        color: #272b36;
+        margin-top: 4px;
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        font-size: 13.5px;
+      }
+      .skills-grid strong {
+        display: block;
+        color: var(--ink);
+        margin-bottom: 3px;
+      }
+      @media (max-width: 640px) {
+        .sheet {
+          padding: 28px 22px;
+        }
+        .links {
+          text-align: left;
+        }
+      }
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+        .toolbar {
+          display: none;
+        }
+        .sheet {
+          box-shadow: none;
+          border: none;
+          padding: 16px 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a href="./" class="btn">&larr; Back to Portfolio</a>
+      <button type="button" class="btn primary" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <main class="sheet">
+      <header>
+        <div>
+          <h1>Abdullah Khalid</h1>
+          <div class="subtitle">AI &amp; Web Developer &bull; B.S. Artificial Intelligence (Semester I)</div>
+        </div>
+        <div class="links">
+          <div><a href="mailto:abdullahkhalid4039@gmail.com">abdullahkhalid4039@gmail.com</a></div>
+          <div>
+            <a href="https://github.com/abdullahkhalid0053" target="_blank" rel="noopener noreferrer">github.com/abdullahkhalid0053</a>
+            &nbsp;&bull;&nbsp;
+            <a href="https://www.linkedin.com/in/abdullahkhalid0053/" target="_blank" rel="noopener noreferrer">linkedin.com/in/abdullahkhalid0053</a>
+          </div>
+          <div>
+            <a href="https://www.fiverr.com/abdullahh_dev53" target="_blank" rel="noopener noreferrer">fiverr.com/abdullahh_dev53</a>
+            &nbsp;&bull;&nbsp; Pakistan (Remote Worldwide)
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p class="desc">
+          First-semester B.S. Artificial Intelligence undergraduate at FAST-NUCES building practical AI agent systems,
+          deterministic diagnostics pipelines, and responsive, motion-crafted web storefronts. Focused on reliability,
+          transparent verification, and clean human interfaces.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">National University of Computer &amp; Emerging Sciences (FAST-NUCES)</span>
+            <span class="item-meta">Fall 2026 &ndash; 2030</span>
+          </div>
+          <div class="item-sub">B.S. Artificial Intelligence &bull; Chiniot&ndash;Faisalabad Campus</div>
+          <p class="desc">
+            Coursework &amp; Semester Projects: Structured C++ Programming (Circuit Cascade engine) and ICT Web Engineering (Cookie Crush pure HTML5/CSS3 storefront).
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Veritas v7.0 &mdash; Deterministic AI Diagnostics Engine</span>
+            <span class="item-meta">PowerShell 5.1 &bull; Gemini &bull; HTML/CSS/JS</span>
+          </div>
+          <p class="desc">
+            Architected a 5-stage diagnostic pipeline with an 8-dimension evidence independence ledger, per-device clock calibration,
+            4-grade hypothesis elimination, and a 3-round hash-locked repair loop verified by 64 offline safety and mutation checks.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">NUVOS &mdash; 71-Tool Desktop Voice &amp; OS Agent</span>
+            <span class="item-meta">Python &bull; PyQt6 &bull; Gemini / Ollama &bull; SQLite</span>
+          </div>
+          <p class="desc">
+            Built a Windows automation assistant uniting 21 Windows-MCP OS actions and 50 custom Python tools behind a PyQt6
+            Command Center, faster-whisper STT, Silero VAD, bilingual EN/UR edge-tts voice, local Qwen 2.5 fallback, and two-tier safety gates.
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Cookie Crush &amp; Tribrew &amp; Co. &mdash; Web Storefronts</span>
+            <span class="item-meta">HTML5 &bull; CSS3 &bull; Vanilla ES6 &bull; GitHub Pages</span>
+          </div>
+          <p class="desc">
+            Delivered a 4-page pure CSS3 bakery storefront featuring a zero-JavaScript stateful add-to-cart drawer (Cookie Crush) alongside
+            interactive craft coffee e-commerce UI and conversion-focused agency storefronts (WebCraft Dev / Studio).
+          </p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Circuit Cascade &mdash; Grid Logic Game</span>
+            <span class="item-meta">C++</span>
+          </div>
+          <p class="desc">
+            Implemented an 8&times;8 grid wire-connection puzzle engine supporting multi-step chain cascades up to 10&times; combos.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <strong>Languages &amp; Core</strong>
+            Python, C++, JavaScript (ES6+), HTML5, CSS3, PowerShell 5.1, SQLite
+          </div>
+          <div>
+            <strong>Frontend &amp; Graphics</strong>
+            React, Vite, Tailwind CSS, GSAP ScrollTrigger, Three.js, Lenis, Framer Motion, Aceternity UI, React Bits, 21st.dev, Unicorn Studio
+          </div>
+          <div>
+            <strong>AI &amp; Tooling</strong>
+            Gemini API, Ollama (qwen2.5:7b), faster-whisper, edge-tts, Silero VAD, PyQt6, Git &amp; GitHub
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
