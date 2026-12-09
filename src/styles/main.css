@@ -1,0 +1,135 @@
+@import '@fontsource-variable/newsreader';
+@import '@fontsource-variable/inter-tight';
+@import '@fontsource/space-mono/400.css';
+@import '@fontsource/space-mono/700.css';
+@import '@fontsource/mrs-saint-delafield/400.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #07080c;
+  --bg-ink: #0a0b0f;
+  --bg-panel: #11141b;
+  --text-light: #f4f4f2;
+  --text-pure: #ffffff;
+  --text-dim: #9a9ca3;
+  --blue-main: #84afe5;
+  --blue-bright: #8fbaf0;
+  --blue-light: #a3c4f1;
+  --blue-mid: #4f88d8;
+  --blue-deep: #2f66b8;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--text-light);
+    font-family: 'Inter Tight Variable', 'Inter Tight', system-ui, sans-serif;
+    overflow-x: clip;
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-light);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #84afe5;
+    color: #0a0b0f;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #07080c;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f66b8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #84afe5;
+}
+
+/* Portrait bottom feather melt into black studio */
+.portrait-hero-mask {
+  mask-image: linear-gradient(to bottom, #000 72%, rgba(0, 0, 0, 0.72) 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, rgba(0, 0, 0, 0.72) 88%, transparent 100%);
+}
+
+/* Glossy studio reflection mask for Work Studio reel */
+.studio-reflection {
+  transform: scaleY(-1);
+  mask-image: linear-gradient(to bottom, transparent 48%, rgba(0, 0, 0, 0.34) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 48%, rgba(0, 0, 0, 0.34) 100%);
+  filter: blur(2.5px) brightness(0.72);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Outlined editorial WHY text backdrop */
+.why-outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(10, 11, 15, 0.22);
+}
+
+/* Gradient Core Project title */
+.project-title-gradient {
+  background: linear-gradient(125deg, #ffffff 18%, #a3c4f1 68%, #84afe5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Monumental Recognition number gradient */
+.recognition-num-gradient {
+  background: linear-gradient(180deg, #ffffff 15%, #a3c4f1 88%, #84afe5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 3D Door leaves stage */
+.door-stage {
+  perspective: 1450px;
+}
+
+/* Keyframes for 21st.dev BorderBeam & ShineBorder */
+@keyframes border-beam {
+  100% {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes shine-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-border-beam {
+  animation: border-beam calc(var(--duration) * 1s) infinite linear;
+}
+
+.animate-shine-spin {
+  animation: shine-spin var(--duration, 12s) infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-border-beam,
+  .animate-shine-spin {
+    animation: none !important;
+  }
+}
